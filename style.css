@@ -66,3 +66,10 @@ h1{color:#fbf6e9;text-shadow:0 0 34px rgba(201,168,106,.22)}h1 em{color:var(--go
 .toast{background:#0c0c0f;color:#ffeec4;border-color:var(--gold-light);box-shadow:0 0 30px rgba(201,168,106,.3)}
 .corrupt{color:#e08a7d}
 @media(max-width:680px){.main-nav{background:rgba(8,8,10,.96);border-top:1px solid rgba(201,168,106,.4)}.record-card{clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}}
+
+/* ===== HEAVEN BACKGROUND v4 ===== */
+body{background:linear-gradient(rgba(6,6,9,.93),rgba(6,6,9,.96)),url("assets/heaven-bg.jpg") center top/cover fixed no-repeat,#08080a}
+.gate-screen{background:linear-gradient(180deg,rgba(5,5,7,.38),rgba(5,5,7,.66) 58%,rgba(5,5,7,.92)),url("assets/heaven-bg.jpg") center/cover no-repeat}
+.gate-center{text-shadow:0 2px 18px rgba(0,0,0,.85)}
+.gate-description{color:#efe7d2}
+.archive-screen,.utility-screen,.detail-screen{position:relative}
