@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#dfddb4">
+  <meta name="description" content="これはフィクションです。THE LOST CELESTIAL ARCHIVE.">
+  <title>これはフィクションです — SERAPHIM : 0</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Shippori+Mincho:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="feather-layer" id="featherLayer" aria-hidden="true"></div>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand-mark" href="#" data-screen="gate" aria-label="Return to gate">
+      <span class="brand-symbol">✧</span><span>SERAPHIM : 0</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <button data-screen="gate">GATE</button>
+      <button data-screen="archive">ARCHIVE</button>
+      <button data-screen="favorites">FAVORITES</button>
+      <button data-screen="history">HISTORY</button>
+    </nav>
+    <div class="top-actions">
+      <span class="archive-id">ARCHIVE No. 000</span>
+      <button class="icon-button" id="soundToggle" title="Ambient sound">♫</button>
+      <button class="icon-button" id="settingsOpen" title="Display settings">⚙</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="screen gate-screen active" id="gateScreen">
+      <div class="gate-side-note">THE LOST CELESTIAL ARCHIVE<br>EST. BEFORE THE FIRST DAWN</div>
+      <div class="gate-center">
+        <div class="eyebrow">A RECORD OF THE FORGOTTEN HEAVEN</div>
+        <div class="gate-halo"><span>✧</span></div>
+        <p class="gate-kicker">THE ARCHIVE THAT REMAINS</p>
+        <h1>これは<br><em>フィクション</em>です<span class="period">.</span></h1>
+        <p class="gate-english">THIS IS FICTION.</p>
+        <div class="gate-rule"><span>✧</span></div>
+        <p class="gate-description">神が去った後も、記録だけは残り続けている。<br>忘れられた天使、神話、遺物、そして存在しなかったもの。</p>
+        <button class="enter-button" id="enterArchive"><span>ENTER ARCHIVE</span></button>
+        <div class="gate-foot">ACCESS AUTHORIZED <span>／</span> RECORDS MAY BE INCOMPLETE</div>
+      </div>
+      <div class="gate-illustration" aria-hidden="true">
+        <div class="engraving-orbit orbit-one"></div><div class="engraving-orbit orbit-two"></div>
+        <div class="eye-engraving"><span class="eye-ring"></span><span class="eye-pupil"></span></div>
+        <div class="wing wing-left">〰</div><div class="wing wing-right">〰</div>
+        <span class="gate-cross">✧</span>
+      </div>
+      <div class="gate-bottom-left">IN NOMINE ARCHIVI</div>
+      <div class="gate-bottom-right">VOL. I — CELESTIAL ORDER</div>
+    </section>
+
+    <section class="screen archive-screen" id="archiveScreen">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE LOST CELESTIAL ARCHIVE / INDEX</p><h2>THE <em>ARCHIVE</em></h2></div>
+        <div class="heading-count"><strong id="recordCount">00</strong><span>RECORDS<br>REGISTERED</span></div>
+      </div>
+      <div class="archive-intro">
+        <p>天界に残された記録を閲覧する。<br><small>Some records are incomplete. Some should not exist.</small></p>
+        <div class="status-strip"><span class="status-dot"></span> ARCHIVE SYSTEM ONLINE <span class="strip-divider">/</span> <span id="archiveDate"></span></div>
+      </div>
+      <div class="archive-tools">
+        <label class="search-box"><span></span><input id="searchInput" type="search" placeholder="Search name, mythology, keyword..."><kbd>SEARCH</kbd></label>
+        <div class="filter-row" id="categoryFilters">
+          <button class="filter-chip active" data-category="ALL">ALL RECORDS</button>
+          <button class="filter-chip" data-category="ANGEL">ANGELS</button>
+          <button class="filter-chip" data-category="DEITY">DEITIES</button>
+          <button class="filter-chip" data-category="MYTH">MYTHS</button>
+          <button class="filter-chip" data-category="RELIC">RELICS</button>
+          <button class="filter-chip" data-category="ANOMALY">ANOMALIES</button>
+        </div>
+        <div class="tool-actions">
+          <button class="text-action" id="randomButton">✧ RANDOM DISCOVERY</button>
+          <button class="text-action" id="editorOpen">＋ NEW RECORD</button>
+        </div>
+      </div>
+      <div class="archive-layout">
+        <aside class="archive-sidebar">
+          <div class="sidebar-block">
+            <span class="micro-label">CLASSIFICATION</span>
+            <div class="classification-list">
+              <button data-category="ALL" class="class-link active"><span>Ⅰ</span> All records <b id="allSideCount">00</b></button>
+              <button data-category="ANGEL" class="class-link"><span>Ⅱ</span> Angelology</button>
+              <button data-category="DEITY" class="class-link"><span>Ⅲ</span> Deities</button>
+              <button data-category="MYTH" class="class-link"><span>Ⅳ</span> Myth & Legend</button>
+              <button data-category="RELIC" class="class-link"><span>Ⅴ</span> Sacred relics</button>
+              <button data-category="ANOMALY" class="class-link"><span>Ⅵ</span> Anomalies</button>
+            </div>
+          </div>
+          <div class="sidebar-block status-card">
+            <span class="micro-label">CELESTIAL STATUS</span>
+            <div class="status-metric"><span>CELESTIAL STABILITY</span><b>87.4%</b><i><u style="width:87.4%"></u></i></div>
+            <div class="status-metric"><span>ORACLE RECEPTION</span><b>64.8%</b><i><u style="width:64.8%"></u></i></div>
+            <div class="status-metric"><span>SEAL INTEGRITY</span><b>92.1%</b><i><u style="width:92.1%"></u></i></div>
+            <div class="status-metric anomaly-metric"><span>ANOMALY RATE</span><b>03.7%</b><i><u style="width:3.7%"></u></i></div>
+          </div>
+          <div class="sidebar-block oracle-card">
+            <span class="micro-label">DAILY DIVINE MESSAGE</span>
+            <div class="oracle-mark">“</div>
+            <p id="dailyMessage">The heavens remember what the world has forgotten.</p>
+            <small>— ORACLE No. 09</small>
+          </div>
+          <button class="terminal-link" id="terminalOpen">ARCHIVE TERMINAL </button>
+        </aside>
+        <div class="record-grid" id="recordGrid" aria-live="polite"></div>
+      </div>
+      <div class="archive-footer"><span>END OF INDEX — OR IS IT?</span><span>THE ARCHIVE IS NOT COMPLETE.</span></div>
+    </section>
+
+    <section class="screen detail-screen" id="detailScreen">
+      <div class="detail-topline">
+        <button class="back-link" id="backToArchive">RETURN TO INDEX</button>
+        <span id="detailRecordNumber">RECORD No. 000</span>
+        <button class="favorite-detail" id="favoriteDetail">☆ SAVE RECORD</button>
+      </div>
+      <article class="sacred-record" id="detailContent"></article>
+      <div class="record-navigation"><button id="previousRecord">PREVIOUS RECORD</button><span>THE CHRONICLE CONTINUES</span><button id="nextRecord">NEXT RECORD</button></div>
+    </section>
+
+    <section class="screen utility-screen" id="favoritesScreen">
+      <div class="section-heading"><div><p class="eyebrow">PERSONAL COLLECTION</p><h2>FAVORITE <em>RECORDS</em></h2></div></div>
+      <div class="record-grid utility-grid" id="favoriteGrid"></div>
+    </section>
+    <section class="screen utility-screen" id="historyScreen">
+      <div class="section-heading"><div><p class="eyebrow">RECENTLY OBSERVED</p><h2>VIEW <em>HISTORY</em></h2></div><button class="text-action" id="clearHistory">CLEAR HISTORY</button></div>
+      <div class="record-grid utility-grid" id="historyGrid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>SERAPHIM : 0</span><span>THIS IS FICTION. — A FICTIONAL ARCHIVE</span><span>© THE LOST CELESTIAL ARCHIVE</span></footer>
+
+  <div class="modal-backdrop" id="editorModal">
+    <div class="modal-panel editor-panel">
+      <div class="modal-heading"><div><p class="eyebrow">ARCHIVE DATABASE / ENTRY</p><h3>RECORD <em>EDITOR</em></h3></div><button class="close-modal" data-close="editorModal">×</button></div>
+      <form id="recordForm">
+        <input type="hidden" id="editId">
+        <div class="form-grid">
+          <label>NAME<input id="formName" required placeholder="Name of the record"></label>
+          <label>CLASSIFICATION<select id="formCategory"><option value="ANGEL">ANGEL</option><option value="DEITY">DEITY</option><option value="MYTH">MYTH</option><option value="RELIC">RELIC</option><option value="ANOMALY">ANOMALY</option></select></label>
+          <label>MYTHOLOGY<input id="formMythology" placeholder="e.g. Abrahamic tradition"></label>
+          <label>ERA<input id="formEra" placeholder="Unknown / Ancient"></label>
+          <label>ORIGIN<input id="formOrigin" placeholder="Origin"></label>
+          <label>SYMBOL<input id="formSymbol" placeholder="Symbol / motif"></label>
+          <label class="full-field">STORY<textarea id="formStory" rows="4" placeholder="伝承・物語"></textarea></label>
+          <label>DEITIES<input id="formDeities" placeholder="Related deities"></label>
+          <label>SACRED OBJECT<input id="formObject" placeholder="Sacred object"></label>
+          <label>LOCATION<input id="formLocation" placeholder="Related location"></label>
+          <label>INTERPRETATION<input id="formInterpretation" placeholder="Interpretation"></label>
+          <label class="full-field">UNKNOWN<textarea id="formUnknown" rows="3" placeholder="Unresolved information"></textarea></label>
+          <label class="full-field">IMAGE URL<input id="formImage" placeholder="Optional image URL"></label>
+        </div>
+        <div class="form-actions"><button type="button" class="danger-button" id="deleteRecord" hidden>DELETE RECORD</button><button type="submit" class="primary-button">SAVE TO ARCHIVE</button></div>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="settingsModal">
+    <div class="modal-panel settings-panel">
+      <div class="modal-heading"><div><p class="eyebrow">PERSONAL PREFERENCES</p><h3>DISPLAY <em>SETTINGS</em></h3></div><button class="close-modal" data-close="settingsModal">×</button></div>
+      <label class="setting-row">TEXT SIZE <select id="textSize"><option value="normal">STANDARD</option><option value="large">LARGE</option></select></label>
+      <label class="setting-row">FLOATING FEATHERS <input type="checkbox" id="featherSetting" checked></label>
+      <label class="setting-row">ANIMATION EFFECTS <input type="checkbox" id="motionSetting" checked></label>
+      <label class="setting-row">AMBIENT SOUND <input type="checkbox" id="audioSetting"></label>
+      <label class="setting-row">SOUND VOLUME <input type="range" id="volumeSetting" min="0" max="100" value="18"></label>
+      <div class="data-actions"><button class="secondary-button" id="exportData">EXPORT JSON</button><label class="secondary-button file-label">IMPORT JSON<input type="file" id="importData" accept="application/json"></label></div>
+      <p class="modal-note">Your records and preferences are stored in this browser only. Export JSON to keep a backup.</p>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="terminalModal">
+    <div class="modal-panel terminal-panel">
+      <div class="modal-heading"><div><p class="eyebrow">ROOT ACCESS / FACILITY CONTROL</p><h3>ARCHIVE <em>TERMINAL</em></h3></div><button class="close-modal" data-close="terminalModal">×</button></div>
+      <div class="terminal-screen">
+        <div class="terminal-line">SERAPHIM : 0 // SYSTEM DIAGNOSTIC</div>
+        <div class="terminal-line">ARCHIVE CORE ............ <b>ONLINE</b></div>
+        <div class="terminal-line">DIVINE CONNECTION ...... <b>UNSTABLE</b></div>
+        <div class="terminal-line">SEALED STORAGE ......... <b>LOCKED</b></div>
+        <div class="terminal-line">UNKNOWN SIGNAL ........ <b class="warning-text">DETECTED</b></div>
+        <div class="terminal-line" id="terminalLog">> Awaiting operator command...</div>
+      </div>
+      <div class="terminal-actions"><button class="secondary-button" id="unlockHidden">REQUEST SEALED ACCESS</button><button class="secondary-button" id="systemLog">VIEW SYSTEM LOG</button></div>
+      <p class="modal-note">A fictional facility interface. Some commands may reveal hidden records.</p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
