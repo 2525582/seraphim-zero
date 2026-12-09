@@ -3,28 +3,29 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#dfddb4">
+  <meta name="theme-color" content="#08080a">
   <meta name="description" content="これはフィクションです。THE LOST CELESTIAL ARCHIVE.">
   <title>これはフィクションです — SERAPHIM : 0</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Shippori+Mincho:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=4">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Shippori+Mincho:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
   <div class="grain" aria-hidden="true"></div>
   <div class="feather-layer" id="featherLayer" aria-hidden="true"></div>
   <div class="ambient-glow" aria-hidden="true"></div>
+  <div class="screen-wipe" id="screenWipe" aria-hidden="true"><span class="wipe-mark">✧</span></div>
 
   <header class="topbar">
     <a class="brand-mark" href="#" data-screen="gate" aria-label="Return to gate">
       <span class="brand-symbol">✧</span><span>SERAPHIM : 0</span>
     </a>
     <nav class="main-nav" aria-label="Main navigation">
-      <button data-screen="gate">GATE</button>
-      <button data-screen="archive">ARCHIVE</button>
-      <button data-screen="favorites">FAVORITES</button>
-      <button data-screen="history">HISTORY</button>
+      <button data-screen="gate">GATE<small>門</small></button>
+      <button data-screen="archive">ARCHIVE<small>記録庫</small></button>
+      <button data-screen="favorites">FAVORITES<small>保存済み</small></button>
+      <button data-screen="history">HISTORY<small>履歴</small></button>
     </nav>
     <div class="top-actions">
       <span class="archive-id">ARCHIVE No. 000</span>
@@ -43,8 +44,9 @@
         <h1>これは<br><em>フィクション</em>です<span class="period">.</span></h1>
         <p class="gate-english">THIS IS FICTION.</p>
         <div class="gate-rule"><span>✧</span></div>
+        <p class="ura-only gate-ura-line">うらがわの記録 ― 神は、もういない。それでも目だけは、まだ開いている。</p>
         <p class="gate-description">神が去った後も、記録だけは残り続けている。<br>忘れられた天使、神話、遺物、そして存在しなかったもの。</p>
-        <button class="enter-button" id="enterArchive"><span>ENTER ARCHIVE</span></button>
+        <button class="enter-button" id="enterArchive"><span>ENTER ARCHIVE<small>記録庫へ入る</small></span></button>
         <div class="gate-foot">ACCESS AUTHORIZED <span>／</span> RECORDS MAY BE INCOMPLETE</div>
       </div>
       <div class="gate-illustration" aria-hidden="true">
@@ -67,7 +69,7 @@
         <div class="status-strip"><span class="status-dot"></span> ARCHIVE SYSTEM ONLINE <span class="strip-divider">/</span> <span id="archiveDate"></span></div>
       </div>
       <div class="archive-tools">
-        <label class="search-box"><span></span><input id="searchInput" type="search" placeholder="Search name, mythology, keyword..."><kbd>SEARCH</kbd></label>
+        <label class="search-box"><span></span><input id="searchInput" type="search" placeholder="名前・神話・キーワードで検索…"><kbd>SEARCH</kbd></label>
         <div class="filter-row" id="categoryFilters">
           <button class="filter-chip active" data-category="ALL">ALL RECORDS</button>
           <button class="filter-chip" data-category="ANGEL">ANGELS</button>
@@ -77,14 +79,14 @@
           <button class="filter-chip" data-category="ANOMALY">ANOMALIES</button>
         </div>
         <div class="tool-actions">
-          <button class="text-action" id="randomButton">✧ RANDOM DISCOVERY</button>
-          <button class="text-action" id="editorOpen">＋ NEW RECORD</button>
+          <button class="text-action" id="randomButton">✧ RANDOM DISCOVERY<small>ランダムでひらく</small></button>
+          <button class="text-action" id="editorOpen">＋ NEW RECORD<small>新しい記録</small></button>
         </div>
       </div>
       <div class="archive-layout">
         <aside class="archive-sidebar">
           <div class="sidebar-block">
-            <span class="micro-label">CLASSIFICATION</span>
+            <span class="micro-label">CLASSIFICATION ／ 分類</span>
             <div class="classification-list">
               <button data-category="ALL" class="class-link active"><span>Ⅰ</span> All records <b id="allSideCount">00</b></button>
               <button data-category="ANGEL" class="class-link"><span>Ⅱ</span> Angelology</button>
@@ -95,19 +97,20 @@
             </div>
           </div>
           <div class="sidebar-block status-card">
-            <span class="micro-label">CELESTIAL STATUS</span>
+            <span class="micro-label">CELESTIAL STATUS ／ 天界の状態</span>
             <div class="status-metric"><span>CELESTIAL STABILITY</span><b>87.4%</b><i><u style="width:87.4%"></u></i></div>
             <div class="status-metric"><span>ORACLE RECEPTION</span><b>64.8%</b><i><u style="width:64.8%"></u></i></div>
             <div class="status-metric"><span>SEAL INTEGRITY</span><b>92.1%</b><i><u style="width:92.1%"></u></i></div>
             <div class="status-metric anomaly-metric"><span>ANOMALY RATE</span><b>03.7%</b><i><u style="width:3.7%"></u></i></div>
           </div>
           <div class="sidebar-block oracle-card">
-            <span class="micro-label">DAILY DIVINE MESSAGE</span>
+            <span class="micro-label">DAILY DIVINE MESSAGE ／ 今日の神託</span>
             <div class="oracle-mark">“</div>
             <p id="dailyMessage">The heavens remember what the world has forgotten.</p>
+            <p class="ura-only ura-oracle">神は■■だった。だから、記録だけが残った。</p>
             <small>— ORACLE No. 09</small>
           </div>
-          <button class="terminal-link" id="terminalOpen">ARCHIVE TERMINAL </button>
+          <button class="terminal-link" id="terminalOpen">ARCHIVE TERMINAL ／ ターミナルを開く</button>
         </aside>
         <div class="record-grid" id="recordGrid" aria-live="polite"></div>
       </div>
@@ -116,7 +119,7 @@
 
     <section class="screen detail-screen" id="detailScreen">
       <div class="detail-topline">
-        <button class="back-link" id="backToArchive">RETURN TO INDEX</button>
+        <button class="back-link" id="backToArchive">RETURN TO INDEX ／ 一覧へ戻る</button>
         <span id="detailRecordNumber">RECORD No. 000</span>
         <button class="favorite-detail" id="favoriteDetail">☆ SAVE RECORD</button>
       </div>
@@ -125,16 +128,16 @@
     </section>
 
     <section class="screen utility-screen" id="favoritesScreen">
-      <div class="section-heading"><div><p class="eyebrow">PERSONAL COLLECTION</p><h2>FAVORITE <em>RECORDS</em></h2></div></div>
+      <div class="section-heading"><div><p class="eyebrow">PERSONAL COLLECTION ／ あなたの保存記録</p><h2>FAVORITE <em>RECORDS</em></h2></div></div>
       <div class="record-grid utility-grid" id="favoriteGrid"></div>
     </section>
     <section class="screen utility-screen" id="historyScreen">
-      <div class="section-heading"><div><p class="eyebrow">RECENTLY OBSERVED</p><h2>VIEW <em>HISTORY</em></h2></div><button class="text-action" id="clearHistory">CLEAR HISTORY</button></div>
+      <div class="section-heading"><div><p class="eyebrow">RECENTLY OBSERVED ／ 最近見た記録</p><h2>VIEW <em>HISTORY</em></h2></div><button class="text-action" id="clearHistory">CLEAR ／ 履歴を消す</button></div>
       <div class="record-grid utility-grid" id="historyGrid"></div>
     </section>
   </main>
 
-  <footer class="site-footer"><span>SERAPHIM : 0</span><span>THIS IS FICTION. — A FICTIONAL ARCHIVE</span><span>© THE LOST CELESTIAL ARCHIVE</span></footer>
+  <footer class="site-footer"><span>SERAPHIM : 0</span><button class="ura-toggle" id="uraToggle">うらモード</button><span>THIS IS FICTION. — A FICTIONAL ARCHIVE</span><span>© THE LOST CELESTIAL ARCHIVE</span></footer>
 
   <div class="modal-backdrop" id="editorModal">
     <div class="modal-panel editor-panel">
@@ -191,6 +194,6 @@
   </div>
 
   <div class="toast" id="toast" role="status"></div>
-  <script src="script.js?v=4"></script>
+  <script src="script.js?v=5"></script>
 </body>
 </html>
